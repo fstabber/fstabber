@@ -12,10 +12,7 @@ into motorsport, linux, and making things work better.
 - **[mulsanne](https://github.com/szpolny/mulsanne)** — overlay and telemetry for Le Mans Ultimate. [website ↗](https://mulsanne.xyz/)
 - **[outlap](https://github.com/szpolny/outlap)** — motorsport schedules in your timezone, with calendar feeds. [website ↗](https://outlap.lol/)
 - **[manage.nix](https://github.com/szpolny/manage.nix)** — deploy and manage fleets of NixOS and macOS machines.
-- **[braketune](https://github.com/szpolny/braketune)** — brake force control for Fanatec pedals on linux.
 - **[linuxz](https://github.com/szpolny/linuxz)** — DayZ launcher for linux, with mods through Steam and Proton.
-- **[calendar-kit](https://github.com/szpolny/calendar-kit)** — shared Svelte calendar components and scheduling utilities.
-- **[mulsanne-server](https://github.com/szpolny/mulsanne-server)** — backend for lap rankings and car setup sharing.
 
 ### toolbox
 
