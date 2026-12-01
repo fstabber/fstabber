@@ -11,12 +11,8 @@ into motorsport, linux, and making things work better.
 
 - **[mulsanne](https://github.com/szpolny/mulsanne)** — overlay and telemetry for Le Mans Ultimate. [website ↗](https://mulsanne.xyz/)
 - **[outlap](https://github.com/szpolny/outlap)** — motorsport schedules in your timezone, with calendar feeds. [website ↗](https://outlap.lol/)
-- **[manage.nix](https://github.com/szpolny/manage.nix)** — deploy and manage fleets of NixOS and macOS machines.
+- **[kiln](https://github.com/szpolny/kiln)** — desktop control plane for coding agents, written in Rust with GPUI.
 - **[linuxz](https://github.com/szpolny/linuxz)** — DayZ launcher for linux, with mods through Steam and Proton.
-
-### toolbox
-
-`rust` `typescript` `svelte` `tauri` `linux` `nix`
 
 ---
 
