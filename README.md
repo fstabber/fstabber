@@ -3,17 +3,17 @@
 developer & sysadmin. i build desktop apps, web tools, and infrastructure.<br>
 into motorsport, linux, and making things work better.
 
-[github](https://github.com/szpolny) · [email](mailto:szymonpolny@outlook.com)
+[github](https://github.com/fstabber) · [email](mailto:szymonpolny@outlook.com)
 
 ---
 
 ### projects
 
-- **[mulsanne](https://github.com/szpolny/mulsanne)** — overlay and telemetry for Le Mans Ultimate. [website ↗](https://mulsanne.xyz/)
-- **[outlap](https://github.com/szpolny/outlap)** — motorsport schedules in your timezone, with calendar feeds. [website ↗](https://outlap.lol/)
-- **[kiln](https://github.com/szpolny/kiln)** — desktop control plane for coding agents, written in Rust with GPUI.
-- **[linuxz](https://github.com/szpolny/linuxz)** — DayZ launcher for linux, with mods through Steam and Proton.
+- **[mulsanne](https://github.com/fstabber/mulsanne)** — overlay and telemetry for Le Mans Ultimate. [website ↗](https://mulsanne.xyz/)
+- **[outlap](https://github.com/fstabber/outlap)** — motorsport schedules in your timezone, with calendar feeds. [website ↗](https://outlap.lol/)
+- **[kiln](https://github.com/fstabber/kiln)** — desktop control plane for coding agents, written in Rust with GPUI.
+- **[linuxz](https://github.com/fstabber/linuxz)** — DayZ launcher for linux, with mods through Steam and Proton.
 
 ---
 
-[all repositories ↗](https://github.com/szpolny?tab=repositories)
+[all repositories ↗](https://github.com/fstabber?tab=repositories)
